@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mehdify.vercel.app/sitemap.xml
+Sitemap: https://imehdi79.github.io/sitemap.xml

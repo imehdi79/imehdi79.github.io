@@ -2,7 +2,7 @@
 
 Shared names between `index.html` / `404.html` (markup), `styles.css` (style) and `main.js` (behaviour). If it is not here, do not depend on it across files.
 
-Canonical URL: `https://mehdify.vercel.app/`. Files are served from the repo root: `/styles.css`, `/main.js`, `/favicon.svg`, `/Mehdi_Rezaei_CV.pdf`.
+Canonical URL: `https://imehdi79.github.io/`. Files are served from the repo root: `/styles.css`, `/main.js`, `/favicon.svg`, `/Mehdi_Rezaei_CV.pdf`.
 
 ## Document shell
 
