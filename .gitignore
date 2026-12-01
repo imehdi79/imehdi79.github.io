@@ -1,0 +1,25 @@
+# Vercel
+.vercel
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Tooling
+node_modules/
+*.log
+
+# Lighthouse reports
+*.report.html
+*.report.json
+lighthouse/
+
+# Claude Code local state
+.claude/
