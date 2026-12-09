@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://imehdi79.github.io/sitemap.xml
+Sitemap: https://mehdify.com/sitemap.xml

@@ -2,7 +2,7 @@
 
 Personal portfolio site. Plain HTML, CSS and vanilla JS: no framework, no build step, no runtime dependencies.
 
-Live: https://imehdi79.github.io (GitHub Pages, deployed from `main`)
+Live: https://mehdify.com (GitHub Pages, deployed from `main`; custom domain set in `CNAME`)
 
 ## Files
 
