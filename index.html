@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0EBJt0+ulDxN8n09lHGBGNu3vD8aJGgtSVKIOi6MtAI='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://flowledger.mehdify.com https://flowledger-api.mehdify.com https://rate-guard.mehdify.com https://rate-guard-api.mehdify.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0EBJt0+ulDxN8n09lHGBGNu3vD8aJGgtSVKIOi6MtAI='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://inventory-engine.pages.dev https://inventory-api.mehdify.com https://booking-engine-xj6.pages.dev https://booking-api.mehdify.com https://editor-v2.mehdify.com https://saldo.mehdify.com https://flowledger.mehdify.com https://flowledger-api.mehdify.com https://rate-guard.mehdify.com https://rate-guard-api.mehdify.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
   <title>Mehdi Rezaei · Senior Full-Stack Engineer</title>
   <meta name="description" content="Mehdi Rezaei, Senior Full-Stack Engineer. 6+ years building ERP, travel booking and accounting software with TypeScript, NestJS, Next.js and PostgreSQL.">
   <link rel="canonical" href="https://imehdi79.github.io/">
@@ -29,8 +29,7 @@
     "email": "mailto:its.mehdirezaei@gmail.com",
     "sameAs": [
       "https://www.linkedin.com/in/imehd-i79/",
-      "https://github.com/imehdi79",
-      "https://github.com/msh-rzi"
+      "https://github.com/imehdi79"
     ],
     "address": {
       "@type": "PostalAddress",
@@ -91,8 +90,46 @@
     <section id="projects" class="section" aria-labelledby="projects-title">
       <div class="container">
         <h2 class="section-title" id="projects-title">Projects</h2>
-        <p class="section-lede">Open-source systems you can read and run, plus client work I can describe but not link.</p>
+        <p class="section-lede">Open-source systems you can read, run and try live, plus client work.</p>
         <ul class="project-grid">
+          <li>
+            <article class="card">
+              <h3 class="card-title">ERP Inventory Engine</h3>
+              <p class="card-kicker">Concurrency-safe stock ledger</p>
+              <p class="card-body">Two orders taking the last units at once should never push stock below zero. An append-only ledger with lots and expiry (FEFO), reservations, transfers and maker-checker adjustments, enforced in PostgreSQL with row-level security and row locks in a fixed order. In a k6 run, 100 concurrent issues for the last 20 units gave exactly 20 successes.</p>
+              <ul class="tag-list">
+                <li class="tag">NestJS</li>
+                <li class="tag">Drizzle</li>
+                <li class="tag">PostgreSQL (RLS)</li>
+                <li class="tag">React</li>
+                <li class="tag">k6</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-ghost btn-sm" href="https://github.com/imehdi79/inventory-booking-engines" target="_blank" rel="noopener noreferrer" aria-label="Code for the ERP Inventory Engine">Code</a>
+                <a class="btn btn-ghost btn-sm" href="https://inventory-engine.pages.dev" target="_blank" rel="noopener noreferrer" data-health-check aria-label="Demo of the ERP Inventory Engine">Demo</a>
+                <a class="btn btn-ghost btn-sm" href="https://inventory-api.mehdify.com/docs" target="_blank" rel="noopener noreferrer" data-health-check aria-label="API docs for the ERP Inventory Engine">API docs</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <h3 class="card-title">Hotel Booking Engine</h3>
+              <p class="card-kicker">Hotel CRS backend with no overbooking</p>
+              <p class="card-body">Availability, rates and restrictions, agency allotments and holds with a TTL. Confirm is idempotent, so a retry after a timeout charges once, and a transactional outbox feeds a mock channel manager. In a k6 run, 100 concurrent holds for the last 3 rooms gave exactly 3 bookings.</p>
+              <ul class="tag-list">
+                <li class="tag">NestJS</li>
+                <li class="tag">PostgreSQL</li>
+                <li class="tag">Idempotency</li>
+                <li class="tag">Outbox</li>
+                <li class="tag">React</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-ghost btn-sm" href="https://github.com/imehdi79/inventory-booking-engines" target="_blank" rel="noopener noreferrer" aria-label="Code for the Hotel Booking Engine">Code</a>
+                <a class="btn btn-ghost btn-sm" href="https://booking-engine-xj6.pages.dev" target="_blank" rel="noopener noreferrer" data-health-check aria-label="Demo of the Hotel Booking Engine">Demo</a>
+                <a class="btn btn-ghost btn-sm" href="https://booking-api.mehdify.com/docs" target="_blank" rel="noopener noreferrer" data-health-check aria-label="API docs for the Hotel Booking Engine">API docs</a>
+              </div>
+            </article>
+          </li>
           <li>
             <article class="card">
               <h3 class="card-title">FlowLedger</h3>
@@ -144,7 +181,10 @@
                 <li class="tag">Three.js</li>
                 <li class="tag">NestJS</li>
               </ul>
-              <p class="card-note">Private client project</p>
+              <div class="card-actions">
+                <a class="btn btn-ghost btn-sm" href="https://editor-v2.mehdify.com" target="_blank" rel="noopener noreferrer" data-health-check aria-label="Open the Construct Editor v2 app">Open app</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/imehdi79/editor-backend" target="_blank" rel="noopener noreferrer" aria-label="Backend code for Construct Editor v2">Backend code</a>
+              </div>
             </article>
           </li>
           <li>
@@ -157,7 +197,9 @@
                 <li class="tag">Android</li>
                 <li class="tag">Web</li>
               </ul>
-              <p class="card-note">Private client project</p>
+              <div class="card-actions">
+                <a class="btn btn-ghost btn-sm" href="https://saldo.mehdify.com" target="_blank" rel="noopener noreferrer" data-health-check aria-label="Open the Saldo app">Open app</a>
+              </div>
             </article>
           </li>
           <li>
@@ -189,7 +231,7 @@
                 <li class="tag">Zod</li>
               </ul>
               <div class="card-actions">
-                <a class="btn btn-ghost btn-sm" href="https://github.com/msh-rzi/solutions" target="_blank" rel="noopener noreferrer" aria-label="Code for the engineering case studies">Code</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/imehdi79/solutions" target="_blank" rel="noopener noreferrer" aria-label="Code for the engineering case studies">Code</a>
               </div>
             </article>
           </li>
@@ -343,7 +385,6 @@
           <li><span class="contact-label">Email</span> <a href="mailto:its.mehdirezaei@gmail.com">its.mehdirezaei@gmail.com</a></li>
           <li><span class="contact-label">LinkedIn</span> <a href="https://www.linkedin.com/in/imehd-i79/" target="_blank" rel="noopener noreferrer">linkedin.com/in/imehd-i79</a></li>
           <li><span class="contact-label">GitHub</span> <a href="https://github.com/imehdi79" target="_blank" rel="noopener noreferrer">github.com/imehdi79</a></li>
-          <li><span class="contact-label">GitHub</span> <a href="https://github.com/msh-rzi" target="_blank" rel="noopener noreferrer">github.com/msh-rzi</a></li>
           <li><span class="contact-label">Location</span> <span>Near Isfahan, Iran (UTC+3:30). Open to remote roles or relocation.</span></li>
         </ul>
         <div class="btn-row">
