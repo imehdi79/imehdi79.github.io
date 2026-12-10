@@ -45,7 +45,8 @@
       "TypeScript", "Node.js", "NestJS", "React", "Next.js", "PostgreSQL", "Redis", "Prisma", "Drizzle", "Docker", "Traefik",
       "API contract design", "Domain modeling", "Multi-tenant architecture", "Concurrency control",
       "Transaction handling", "Idempotent flows", "Performance tuning", "Offline-first sync",
-      "ERP workflows", "OTA / CRS systems", "Accounting & ledgers"
+      "ERP workflows", "OTA / CRS systems", "Accounting & ledgers",
+      "Model Context Protocol (MCP)", "AI agent tooling", "LLM evaluation"
     ],
     "knowsLanguage": ["English", "German", "Persian"]
   }
@@ -137,40 +138,18 @@
           </li>
           <li>
             <article class="card">
-              <h3 class="card-title">FlowLedger</h3>
-              <p class="card-kicker">Multi-tenant financial audit-trail ledger</p>
-              <p class="card-body">Financial records that are edited in place lose their history. FlowLedger keeps an append-only PostgreSQL event log with per-tenant Row-Level Security, idempotent writes and a tamper-evident SHA-256 export.</p>
+              <h3 class="card-title">Inventory &amp; Booking MCP Server</h3>
+              <p class="card-kicker">AI agent tools over the two engines</p>
+              <p class="card-body">Lets Claude and other AI agents check stock and search hotel availability on the live demos. The engines' permissions still apply: an agent running as a warehouse clerk never sees costs, and one running as an agency agent sees sell prices only. The repo is set up for coding agents too, with shared rules, a custom skill, lint and test hooks, and 18 eval cases for tool choice.</p>
               <ul class="tag-list">
-                <li class="tag">NestJS</li>
-                <li class="tag">Prisma</li>
-                <li class="tag">PostgreSQL (RLS)</li>
-                <li class="tag">Next.js</li>
+                <li class="tag">MCP</li>
                 <li class="tag">TypeScript</li>
+                <li class="tag">Zod</li>
+                <li class="tag">LLM evals</li>
+                <li class="tag">Claude Code</li>
               </ul>
               <div class="card-actions">
-                <a class="btn btn-ghost btn-sm" href="https://github.com/imehdi79/flow-ledger" target="_blank" rel="noopener noreferrer" aria-label="Code for FlowLedger">Code</a>
-                <a class="btn btn-ghost btn-sm" href="https://flowledger.mehdify.com" target="_blank" rel="noopener noreferrer" data-health-check aria-label="Demo of FlowLedger">Demo</a>
-                <a class="btn btn-ghost btn-sm" href="https://flowledger-api.mehdify.com/docs" target="_blank" rel="noopener noreferrer" data-health-check aria-label="API docs for FlowLedger">API docs</a>
-              </div>
-            </article>
-          </li>
-          <li>
-            <article class="card">
-              <h3 class="card-title">RateGuard</h3>
-              <p class="card-kicker">Multi-tenant rate-limiting API gateway</p>
-              <p class="card-body">Per-server counters let bursts slip past API limits. RateGuard uses an atomic Redis sliding window in Lua, per-tenant limits, a Postgres audit trail and a live dashboard. k6 load test: p95 1.96 ms at 200 req/s.</p>
-              <ul class="tag-list">
-                <li class="tag">NestJS</li>
-                <li class="tag">Redis (Lua)</li>
-                <li class="tag">PostgreSQL</li>
-                <li class="tag">Next.js</li>
-                <li class="tag">Docker</li>
-                <li class="tag">k6</li>
-              </ul>
-              <div class="card-actions">
-                <a class="btn btn-ghost btn-sm" href="https://github.com/imehdi79/rate-guard" target="_blank" rel="noopener noreferrer" aria-label="Code for RateGuard">Code</a>
-                <a class="btn btn-ghost btn-sm" href="https://rate-guard.mehdify.com" target="_blank" rel="noopener noreferrer" data-health-check aria-label="Demo of RateGuard">Demo</a>
-                <a class="btn btn-ghost btn-sm" href="https://rate-guard-api.mehdify.com/docs" target="_blank" rel="noopener noreferrer" data-health-check aria-label="API docs for RateGuard">API docs</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/imehdi79/inventory-booking-mcp" target="_blank" rel="noopener noreferrer" aria-label="Code for the Inventory and Booking MCP Server">Code</a>
               </div>
             </article>
           </li>
@@ -220,6 +199,45 @@
               </ul>
               <div class="card-actions">
                 <a class="btn btn-ghost btn-sm" href="https://fliesen-aman.de" target="_blank" rel="noopener noreferrer" aria-label="Visit site fliesen-aman.de">Visit site</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <h3 class="card-title">FlowLedger</h3>
+              <p class="card-kicker">Multi-tenant financial audit-trail ledger</p>
+              <p class="card-body">Financial records that are edited in place lose their history. FlowLedger keeps an append-only PostgreSQL event log with per-tenant Row-Level Security, idempotent writes and a tamper-evident SHA-256 export.</p>
+              <ul class="tag-list">
+                <li class="tag">NestJS</li>
+                <li class="tag">Prisma</li>
+                <li class="tag">PostgreSQL (RLS)</li>
+                <li class="tag">Next.js</li>
+                <li class="tag">TypeScript</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-ghost btn-sm" href="https://github.com/imehdi79/flow-ledger" target="_blank" rel="noopener noreferrer" aria-label="Code for FlowLedger">Code</a>
+                <a class="btn btn-ghost btn-sm" href="https://flowledger.mehdify.com" target="_blank" rel="noopener noreferrer" data-health-check aria-label="Demo of FlowLedger">Demo</a>
+                <a class="btn btn-ghost btn-sm" href="https://flowledger-api.mehdify.com/docs" target="_blank" rel="noopener noreferrer" data-health-check aria-label="API docs for FlowLedger">API docs</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <h3 class="card-title">RateGuard</h3>
+              <p class="card-kicker">Multi-tenant rate-limiting API gateway</p>
+              <p class="card-body">Per-server counters let bursts slip past API limits. RateGuard uses an atomic Redis sliding window in Lua, per-tenant limits, a Postgres audit trail and a live dashboard. k6 load test: p95 1.96 ms at 200 req/s.</p>
+              <ul class="tag-list">
+                <li class="tag">NestJS</li>
+                <li class="tag">Redis (Lua)</li>
+                <li class="tag">PostgreSQL</li>
+                <li class="tag">Next.js</li>
+                <li class="tag">Docker</li>
+                <li class="tag">k6</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-ghost btn-sm" href="https://github.com/imehdi79/rate-guard" target="_blank" rel="noopener noreferrer" aria-label="Code for RateGuard">Code</a>
+                <a class="btn btn-ghost btn-sm" href="https://rate-guard.mehdify.com" target="_blank" rel="noopener noreferrer" data-health-check aria-label="Demo of RateGuard">Demo</a>
+                <a class="btn btn-ghost btn-sm" href="https://rate-guard-api.mehdify.com/docs" target="_blank" rel="noopener noreferrer" data-health-check aria-label="API docs for RateGuard">API docs</a>
               </div>
             </article>
           </li>
@@ -358,6 +376,15 @@
               <li class="tag">Pricing &amp; inventory sync</li>
               <li class="tag">Accounting &amp; ledgers</li>
               <li class="tag">Audit-ready logging</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group-title">AI engineering</h3>
+            <ul class="tag-list">
+              <li class="tag">MCP servers</li>
+              <li class="tag">Tool design for LLMs</li>
+              <li class="tag">LLM evals</li>
+              <li class="tag">Claude Code (skills, hooks)</li>
             </ul>
           </div>
           <div class="skill-group">
