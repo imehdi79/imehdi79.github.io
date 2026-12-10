@@ -42,11 +42,11 @@
       "addressCountry": "IR"
     },
     "knowsAbout": [
-      "TypeScript", "Node.js", "NestJS", "React", "Next.js", "PostgreSQL", "Redis", "Prisma", "Drizzle", "Docker", "Traefik",
+      "TypeScript", "Node.js", "NestJS", "React", "Next.js", "PostgreSQL", "Redis", "Prisma", "Drizzle", "Python", "FastAPI", "Docker", "Traefik",
       "API contract design", "Domain modeling", "Multi-tenant architecture", "Concurrency control",
       "Transaction handling", "Idempotent flows", "Performance tuning", "Offline-first sync",
-      "ERP workflows", "OTA / CRS systems", "Accounting & ledgers",
-      "Model Context Protocol (MCP)", "AI agent tooling", "LLM evaluation"
+      "ERP workflows", "OTA / CRS systems", "Accounting & ledgers", "Accounts payable automation", "DATEV export",
+      "Model Context Protocol (MCP)", "AI agent tooling", "LLM document extraction", "LLM evaluation"
     ],
     "knowsLanguage": ["English", "German", "Persian"]
   }
@@ -133,6 +133,23 @@
                 <a class="btn btn-ghost btn-sm" href="https://github.com/imehdi79/inventory-booking-engines" target="_blank" rel="noopener noreferrer" aria-label="Code for the Hotel Booking Engine">Code</a>
                 <a class="btn btn-ghost btn-sm" href="https://booking.mehdify.com" target="_blank" rel="noopener noreferrer" data-health-check aria-label="Demo of the Hotel Booking Engine">Demo</a>
                 <a class="btn btn-ghost btn-sm" href="https://booking-api.mehdify.com/docs" target="_blank" rel="noopener noreferrer" data-health-check aria-label="API docs for the Hotel Booking Engine">API docs</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <h3 class="card-title">AP Invoice Automation</h3>
+              <p class="card-kicker">Supplier invoices to DATEV, with a person in the loop</p>
+              <p class="card-body">Reads supplier invoices with Claude and checks each one against its purchase order and the goods actually received. A price above the order, missing goods or a duplicate goes to a person, who approves it with a written reason or rejects it. Approved invoices are exported as a DATEV Buchungsstapel, and CI runs the whole stack in Docker on every push.</p>
+              <ul class="tag-list">
+                <li class="tag">NestJS</li>
+                <li class="tag">PostgreSQL</li>
+                <li class="tag">Python</li>
+                <li class="tag">Claude API</li>
+                <li class="tag">DATEV</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-ghost btn-sm" href="https://github.com/imehdi79/ap-invoice-automation" target="_blank" rel="noopener noreferrer" aria-label="Code for AP Invoice Automation">Code</a>
               </div>
             </article>
           </li>
@@ -346,6 +363,7 @@
               <li class="tag">PostgreSQL / Redis</li>
               <li class="tag">Prisma / Drizzle</li>
               <li class="tag">Docker / Traefik</li>
+              <li class="tag">Python / FastAPI</li>
             </ul>
           </div>
           <div class="skill-group">
@@ -375,6 +393,7 @@
               <li class="tag">OTA / CRS systems</li>
               <li class="tag">Pricing &amp; inventory sync</li>
               <li class="tag">Accounting &amp; ledgers</li>
+              <li class="tag">Accounts payable (DATEV)</li>
               <li class="tag">Audit-ready logging</li>
             </ul>
           </div>
@@ -382,6 +401,7 @@
             <h3 class="skill-group-title">AI engineering</h3>
             <ul class="tag-list">
               <li class="tag">MCP servers</li>
+              <li class="tag">Claude API (tool use, PDFs)</li>
               <li class="tag">Tool design for LLMs</li>
               <li class="tag">LLM evals</li>
               <li class="tag">Claude Code (skills, hooks)</li>
